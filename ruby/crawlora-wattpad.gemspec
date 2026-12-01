@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-wattpad"
   spec.version = Crawlora::Wattpad::VERSION
   spec.summary = "Wattpad API client for Crawlora (11 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted Wattpad API. Covers story, author, search, category, language, and public comment data across 11 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted Wattpad API. Access story, author, search, category, language, and public comment data. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"

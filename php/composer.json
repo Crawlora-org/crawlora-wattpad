@@ -1,6 +1,6 @@
 {
   "name": "crawlora/wattpad",
-  "description": "Crawlora Wattpad API client with 11 endpoints for story, author, search, category, language, and public comment data",
+  "description": "PHP client for Crawlora's hosted Wattpad API. Access story, author, search, category, language, and public comment data.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -41,6 +41,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=wattpad-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-wattpad",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=wattpad-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-wattpad/blob/main/php/README.md"
   }
 }
