@@ -8,7 +8,7 @@
   <version>0.1.0</version>
   <packaging>jar</packaging>
   <name>Crawlora Wattpad Java Client</name>
-  <description>Java client for Crawlora's hosted Wattpad API, with story, author, search, category, language, and public comment data. Requires a Crawlora API key.</description>
+  <description>Java client for Crawlora's hosted Wattpad API. Access story, author, search, category, language, and public comment data. Requires a Crawlora API key.</description>
   <url>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=wattpad-java-homepage</url>
   <licenses><license><name>MIT License</name><url>https://opensource.org/licenses/MIT</url><distribution>repo</distribution></license></licenses>
   <developers><developer><name>Crawlora</name><organization>Crawlora</organization><organizationUrl>https://crawlora.net/?utm_source=maven-central&amp;utm_medium=referral&amp;utm_campaign=platform-clients&amp;utm_content=wattpad-java-organization-homepage</organizationUrl></developer></developers>
